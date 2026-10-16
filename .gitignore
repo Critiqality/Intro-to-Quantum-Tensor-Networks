@@ -1,0 +1,19 @@
+# Deny by default, then allow only what belongs in the public course repo.
+# This makes it impossible for `git add -A` to publish draft material by accident.
+*
+
+!.gitignore
+!README.md
+!01_tensor_networks_foundations.ipynb
+!02_tensor_networks_quantum_circuits_and_ml.ipynb
+
+!images/
+!images/*.png
+!images/*.jpg
+!images/*.jpeg
+
+# leftovers from the entanglement lecture, not part of these two notebooks
+images/ee_lec1_*
+
+# the photo used by the SVD compression demo in notebook 1
+!svd-compression-qml.png
