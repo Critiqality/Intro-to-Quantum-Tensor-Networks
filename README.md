@@ -11,7 +11,9 @@ a plain Google Colab runtime, and no local installation is required.
 
 ## Instructor Contacts
 
-<!-- TODO: fill in -->
+Cristiano De Nobili: [LinkedIn](https://www.linkedin.com/in/cristiano-de-nobili/), [Personal Website](https://cristianodenobili.com/), cristiano@critiqality.ai
+
+This course was supported by Critiqality: [critiqality.ai](https://www.critiqality.ai/)
 
 ## About Lecture 1
 
@@ -58,4 +60,6 @@ Needs `pennylane` (installed by the first cell) plus `numpy`, `matplotlib` and `
 
 ## Other Information
 
-<!-- TODO: fill in -->
+- [Phase Transition Newsletter](https://joinphasetransition.substack.com/)
+- [Phase Transition Whatsapp Group](https://whatsapp.com/channel/0029Vb70CgCAojYwz1FLDx25)
+- [Phase Transition Platform, soon!](https://phase-transition.eu/)
