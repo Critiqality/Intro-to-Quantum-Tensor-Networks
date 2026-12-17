@@ -63,3 +63,11 @@ Needs `pennylane` (installed by the first cell) plus `numpy`, `matplotlib` and `
 - [Phase Transition Newsletter](https://joinphasetransition.substack.com/)
 - [Phase Transition Whatsapp Group](https://whatsapp.com/channel/0029Vb70CgCAojYwz1FLDx25)
 - [Phase Transition Platform, soon!](https://phase-transition.eu/)
+
+## License
+
+This course is released under the [MIT License](LICENSE).
+© 2026 Critiqality S.r.l. Course created by Cristiano De Nobili.
+
+If you reuse or adapt it, please credit *"Intro to Quantum Tensor Networks" by Cristiano De Nobili, Critiqality*.
+Third-party figures, where present, remain under their original licences.
