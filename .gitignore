@@ -17,3 +17,4 @@ images/ee_lec1_*
 
 # the photo used by the SVD compression demo in notebook 1
 !svd-compression-qml.png
+!LICENSE
