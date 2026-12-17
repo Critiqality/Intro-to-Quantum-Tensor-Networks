@@ -6,8 +6,8 @@ a plain Google Colab runtime, and no local installation is required.
 
 | Lecture | Notebook | Open in Colab |
 |---|---|---|
-| 1. Foundations | [`01_tensor_networks_foundations.ipynb`](01_tensor_networks_foundations.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/denocris/Intro-to-Quantum-Tensor-Networks/blob/main/01_tensor_networks_foundations.ipynb) |
-| 2. Quantum Circuits and Machine Learning | [`02_tensor_networks_quantum_circuits_and_ml.ipynb`](02_tensor_networks_quantum_circuits_and_ml.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/denocris/Intro-to-Quantum-Tensor-Networks/blob/main/02_tensor_networks_quantum_circuits_and_ml.ipynb) |
+| 1. Foundations | [`01_tensor_networks_foundations.ipynb`](01_tensor_networks_foundations.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/critiqality/Intro-to-Quantum-Tensor-Networks/blob/main/01_tensor_networks_foundations.ipynb) |
+| 2. Quantum Circuits and Machine Learning | [`02_tensor_networks_quantum_circuits_and_ml.ipynb`](02_tensor_networks_quantum_circuits_and_ml.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/critiqality/Intro-to-Quantum-Tensor-Networks/blob/main/02_tensor_networks_quantum_circuits_and_ml.ipynb) |
 
 ## Instructor Contacts
 
