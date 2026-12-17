@@ -1,6 +1,6 @@
 # Intro to Quantum Tensor Networks
 
-An 8 hour course on quantum tensor networks for physicists. The course runs on two
+An 2-days course on quantum tensor networks for physicists. The course runs on two
 self-contained Jupyter notebooks: all figures are embedded, every cell runs top to bottom on
 a plain Google Colab runtime, and no local installation is required.
 
@@ -60,9 +60,7 @@ Needs `pennylane` (installed by the first cell) plus `numpy`, `matplotlib` and `
 
 ## Other Information
 
-- [Phase Transition Newsletter](https://joinphasetransition.substack.com/)
-- [Phase Transition Whatsapp Group](https://whatsapp.com/channel/0029Vb70CgCAojYwz1FLDx25)
-- [Phase Transition Platform, soon!](https://phase-transition.eu/)
+If you're finishing up your PhD or postdoc and are interested in working in the deep tech sector in Europe, check out [Phase Transition](https://phase-transition.eu/): it's a dynamic map of the science-based startup ecosystem. It's the perfect place to find European deep tech companies where your scientific expertise really matters. You can follow this project also subscribing to its [newsletter](https://joinphasetransition.substack.com/).
 
 ## License
 
